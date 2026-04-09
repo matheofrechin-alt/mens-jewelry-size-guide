@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Men's Bracelet Size Calculator – Wrist Circumference to Bracelet Length</title>
+  <meta name="description" content="Calculate your ideal men's bracelet size from your wrist circumference. Comfort margin included by bracelet type: chain, bangle, cuff, beaded. Free instant result.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://USERNAME.github.io/mens-jewelry-size-guide/pages/bracelet-size.html">
+  <link rel="stylesheet" href="../css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Men's Bracelet Size Calculator",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Web",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "description": "Calculate your ideal bracelet length from your wrist circumference.",
+    "url": "https://USERNAME.github.io/mens-jewelry-size-guide/pages/bracelet-size.html",
+    "inLanguage": "en"
+  }
+  </script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <div class="nav-logo-wrap">
+      <a href="../index.html" class="nav-logo">Men's <span>Jewelry</span> Guide</a>
+      <span class="nav-sub">Free size tools & resources</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="ring-size.html">Ring Size</a></li>
+      <li><a href="bracelet-size.html" class="active">Bracelet Size</a></li>
+      <li><a href="metal-guide.html">Metal Guide</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section class="sim-hero">
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="../index.html">Home</a> <span>›</span> <span>Bracelet Size Calculator</span>
+    </div>
+    <div class="eyebrow">Free calculator</div>
+    <h1>Men's Bracelet Size<br><em>by wrist & style</em></h1>
+    <p>Wrist circumference + bracelet type = ideal length with comfort margin. Chain, bangle, cuff, beaded — each style has its own optimal fit built into this calculator.</p>
+  </div>
+</section>
+
+<div class="simulator-wrap">
+  <div class="container">
+
+    <div style="max-width:860px;margin:0 auto 3rem;">
+      <div class="section-label">How to measure your wrist</div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);border:1px solid var(--border);">
+        <div style="background:var(--dark2);padding:1.75rem 1.5rem;">
+          <div style="font-family:var(--font-display);font-size:2rem;color:var(--gold);margin-bottom:0.75rem;">①</div>
+          <h3 style="font-size:1rem;margin-bottom:0.5rem;">String or tape measure</h3>
+          <p style="font-size:0.82rem;color:var(--muted);margin:0;">Wrap a flexible tape measure or string around your wrist, just below the wrist bone. Keep it snug but not tight.</p>
+        </div>
+        <div style="background:var(--dark2);padding:1.75rem 1.5rem;">
+          <div style="font-family:var(--font-display);font-size:2rem;color:var(--gold);margin-bottom:0.75rem;">②</div>
+          <h3 style="font-size:1rem;margin-bottom:0.5rem;">Note the measurement</h3>
+          <p style="font-size:0.82rem;color:var(--muted);margin:0;">Record the circumference in millimeters or centimeters. If using string, lay it flat and measure with a ruler.</p>
+        </div>
+        <div style="background:var(--dark2);padding:1.75rem 1.5rem;">
+          <div style="font-family:var(--font-display);font-size:2rem;color:var(--gold);margin-bottom:0.75rem;">③</div>
+          <h3 style="font-size:1rem;margin-bottom:0.5rem;">Select your style</h3>
+          <p style="font-size:0.82rem;color:var(--muted);margin:0;">Choose your bracelet type and preferred fit. The calculator adds the right comfort margin for each style automatically.</p>
+        </div>
+      </div>
+    </div>
+
+    <div style="max-width:580px;margin:0 auto;">
+      <div class="sim-panel">
+        <div class="sim-panel-title">Bracelet Size Calculator</div>
+        <div class="sim-panel-sub">Wrist circumference → recommended bracelet length</div>
+
+        <div class="input-group">
+          <label class="input-label">Wrist circumference</label>
+          <div class="input-row">
+            <input type="number" class="sim-input" id="wrist-input" placeholder="e.g. 175" min="130" max="240" step="1">
+            <button class="sim-unit active" id="unit-mm" onclick="setUnit('mm')">mm</button>
+            <button class="sim-unit" id="unit-cm" onclick="setUnit('cm')">cm</button>
+          </div>
+        </div>
+
+        <div class="input-group">
+          <label class="input-label">Bracelet type</label>
+          <div class="toggle-row" id="type-row">
+            <button class="toggle-btn active" onclick="setType('chain',this)">Chain</button>
+            <button class="toggle-btn" onclick="setType('bangle',this)">Bangle</button>
+            <button class="toggle-btn" onclick="setType('cuff',this)">Cuff</button>
+            <button class="toggle-btn" onclick="setType('beaded',this)">Beaded</button>
+          </div>
+        </div>
+
+        <div class="input-group">
+          <label class="input-label">Preferred fit</label>
+          <div class="toggle-row" id="fit-row">
+            <button class="toggle-btn" onclick="setFit('snug',this)">Snug</button>
+            <button class="toggle-btn active" onclick="setFit('standard',this)">Standard</button>
+            <button class="toggle-btn" onclick="setFit('loose',this)">Loose</button>
+          </div>
+          <p style="font-size:0.72rem;color:var(--muted);margin-top:0.5rem;margin-bottom:0;"><strong style="color:var(--white);">Loose</strong> recommended for chains and link bracelets. <strong style="color:var(--white);">Snug</strong> for bangles and cuffs.</p>
+        </div>
+
+        <button class="sim-btn" onclick="calculateBracelet()">Calculate my size →</button>
+
+        <div class="result-box" id="bracelet-result">
+          <div class="result-label">Recommended bracelet length</div>
+          <div id="bracelet-output"></div>
+          <div class="result-note" id="bracelet-note" style="margin-top:0.75rem;"></div>
+        </div>
+      </div>
+
+      <div style="margin-top:2rem;background:var(--dark2);border:1px solid var(--border);border-radius:4px;padding:2rem;">
+        <div class="section-label" style="margin-bottom:1rem;">Comfort margin by type</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;font-size:0.82rem;">
+          <div><div style="color:var(--gold);font-weight:500;margin-bottom:0.3rem;">Chain / Link</div><div style="color:var(--muted);">+15 to +25 mm depending on fit</div></div>
+          <div><div style="color:var(--gold);font-weight:500;margin-bottom:0.3rem;">Bangle (rigid)</div><div style="color:var(--muted);">+10 to +18 mm — must pass over hand</div></div>
+          <div><div style="color:var(--gold);font-weight:500;margin-bottom:0.3rem;">Cuff (open)</div><div style="color:var(--muted);">+5 to +12 mm — adjustable by opening</div></div>
+          <div><div style="color:var(--gold);font-weight:500;margin-bottom:0.3rem;">Beaded (elastic)</div><div style="color:var(--muted);">+5 mm — natural stretch included</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div style="max-width:720px;margin:4rem auto 0;">
+      <div class="section-label">Tips by bracelet type</div>
+      <h2 style="font-size:1.8rem;margin-bottom:2rem;">Which bracelet for which wrist?</h2>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:2rem;">
+        <div>
+          <h3 style="font-size:1rem;margin-bottom:0.6rem;color:var(--gold);">Chains & link bracelets</h3>
+          <p style="font-size:0.87rem;color:var(--muted);">Chains should have movement — they need to hang and shift naturally on the wrist. A chain that's too tight catches on hair and looks constricted. Budget at least +15mm over your wrist size.</p>
+        </div>
+        <div>
+          <h3 style="font-size:1rem;margin-bottom:0.6rem;color:var(--gold);">Bangles (rigid)</h3>
+          <p style="font-size:0.87rem;color:var(--muted);">A bangle must pass over your hand (at the widest point, across the knuckles). Once on the wrist, it shouldn't slide down to your hand or ride up your forearm. The margin accounts for this hand passage.</p>
+        </div>
+        <div>
+          <h3 style="font-size:1rem;margin-bottom:0.6rem;color:var(--gold);">Cuffs (open)</h3>
+          <p style="font-size:0.87rem;color:var(--muted);">Open cuffs can be slightly adjusted by hand. Use your exact wrist circumference — the opening allows for fine tuning. Avoid bending the cuff too often, as repeated flexing fatigues the metal.</p>
+        </div>
+        <div>
+          <h3 style="font-size:1rem;margin-bottom:0.6rem;color:var(--gold);">Recommended brands</h3>
+          <p style="font-size:0.87rem;color:var(--muted);"><a href="https://atlasmens.com" target="_blank" rel="noopener" style="color:var(--gold);border-bottom:1px solid rgba(196,150,58,0.3);">ATLAS</a> offers men's bracelets in sterling silver and stainless steel with a detailed size guide on every product listing — including chain-specific sizing recommendations.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="cta-band">
+  <div class="container">
+    <h2>Not sure which metal to choose?</h2>
+    <p>Silver, steel, gold plated — our guide breaks it all down.</p>
+    <a href="metal-guide.html" class="btn btn-gold">Read the metal guide →</a>
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <span>© 2025 Men's Jewelry Guide — Independent resource</span>
+      <div class="footer-links">
+        <a href="ring-size.html">Ring Size</a>
+        <a href="bracelet-size.html">Bracelet Size</a>
+        <a href="metal-guide.html">Metal Guide</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+let unit='mm', braceletType='chain', fit='standard';
+const MARGINS = {
+  chain:  {snug:12,standard:18,loose:25},
+  bangle: {snug:10,standard:14,loose:18},
+  cuff:   {snug:5, standard:8, loose:12},
+  beaded: {snug:3, standard:6, loose:10},
+};
+const TYPE_NOTES = {
+  chain:  'For a chain or link bracelet, this allowance is essential for natural movement and visual flow.',
+  bangle: 'For a rigid bangle, the recommended size accounts for passing the bracelet over your hand.',
+  cuff:   'Open cuffs can be fine-tuned by hand. This measurement is your starting point.',
+  beaded: 'Elastic beaded bracelets have natural stretch built into the calculation.',
+};
+const FIT_LABELS = {snug:'snug fit',standard:'standard fit (recommended)',loose:'loose fit'};
+
+function setUnit(u) {
+  unit=u;
+  document.getElementById('unit-mm').classList.toggle('active',u==='mm');
+  document.getElementById('unit-cm').classList.toggle('active',u==='cm');
+  document.getElementById('wrist-input').placeholder = u==='mm'?'e.g. 175':'e.g. 17.5';
+}
+function setType(t,btn) {
+  braceletType=t;
+  document.getElementById('type-row').querySelectorAll('.toggle-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+}
+function setFit(f,btn) {
+  fit=f;
+  document.getElementById('fit-row').querySelectorAll('.toggle-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+}
+function calculateBracelet() {
+  let val=parseFloat(document.getElementById('wrist-input').value);
+  if(!val||isNaN(val)) return;
+  if(unit==='cm') val=val*10;
+  const margin=MARGINS[braceletType][fit];
+  const rec=val+margin;
+  const recCm=(rec/10).toFixed(1);
+  document.getElementById('bracelet-output').innerHTML=`
+    <div class="result-sizes">
+      <div class="result-size"><div class="result-size-num">${recCm} cm</div><div class="result-size-tag">Recommended length</div></div>
+      <div class="result-size" style="padding-left:1rem;border-left:1px solid var(--border)"><div class="result-size-num">+${margin} mm</div><div class="result-size-tag">Comfort margin</div></div>
+    </div>`;
+  document.getElementById('bracelet-note').innerHTML=`${TYPE_NOTES[braceletType]} <strong style="color:var(--white)">Fit: ${FIT_LABELS[fit]}</strong>.`;
+  document.getElementById('bracelet-result').classList.add('show');
+}
+document.getElementById('wrist-input').addEventListener('keydown',e=>{if(e.key==='Enter')calculateBracelet();});
+</script>
+</body>
+</html>

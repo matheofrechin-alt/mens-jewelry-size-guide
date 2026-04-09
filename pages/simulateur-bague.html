@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simulateur taille de bague homme – Taille EU, UK, US en 30 secondes</title>
+  <meta name="description" content="Calculez votre taille de bague en format EU, UK et US à partir du tour de votre doigt en mm ou cm. Simulateur gratuit et instantané pour bijoux homme.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://USERNAME.github.io/guide-bijoux-homme/pages/simulateur-bague.html">
+  <link rel="stylesheet" href="../css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Simulateur taille de bague",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Web",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+    "description": "Calculez votre taille de bague en EU, UK et US à partir du tour de votre doigt.",
+    "url": "https://USERNAME.github.io/guide-bijoux-homme/pages/simulateur-bague.html",
+    "inLanguage": "fr"
+  }
+  </script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <div class="nav-logo-wrap">
+      <a href="../index.html" class="nav-logo">Guide <span>Bijoux</span> Homme</a>
+      <span class="nav-subtitle">Outils & ressources</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="../index.html">Accueil</a></li>
+      <li><a href="simulateur-bague.html" class="active">Bague</a></li>
+      <li><a href="simulateur-bracelet.html">Bracelet</a></li>
+      <li><a href="guide-metaux.html">Métaux</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section class="sim-hero">
+  <div class="hero-glow"></div>
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="../index.html">Accueil</a>
+      <span>›</span>
+      <span>Simulateur taille bague</span>
+    </div>
+    <div class="eyebrow">Simulateur gratuit</div>
+    <h1>Votre taille de bague<br>en <em>30 secondes</em></h1>
+    <p>Entrez le tour de votre doigt en millimètres — obtenez votre taille EU, UK et US instantanément. Pas de compte, pas d'email.</p>
+  </div>
+</section>
+
+<div class="simulator-wrap">
+  <div class="container">
+
+    <!-- HOW TO MEASURE -->
+    <div style="max-width:860px;margin:0 auto 3rem;">
+      <div class="section-label">Comment mesurer</div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);border:1px solid var(--border);">
+        <div style="background:var(--dark2);padding:1.75rem 1.5rem;">
+          <div style="font-family:var(--font-display);font-size:2rem;color:var(--gold);margin-bottom:0.75rem;">①</div>
+          <h3 style="font-size:1rem;margin-bottom:0.5rem;">Ficelle ou papier</h3>
+          <p style="font-size:0.82rem;color:var(--muted);margin:0;">Enroulez une ficelle fine ou une bande de papier autour du doigt concerné (milieu de la journée, doigt légèrement gonflé).</p>
+        </div>
+        <div style="background:var(--dark2);padding:1.75rem 1.5rem;">
+          <div style="font-family:var(--font-display);font-size:2rem;color:var(--gold);margin-bottom:0.75rem;">②</div>
+          <h3 style="font-size:1rem;margin-bottom:0.5rem;">Marquez et mesurez</h3>
+          <p style="font-size:0.82rem;color:var(--muted);margin:0;">Marquez le point de jonction avec un stylo, puis dépliez et mesurez la longueur en millimètres avec une règle.</p>
+        </div>
+        <div style="background:var(--dark2);padding:1.75rem 1.5rem;">
+          <div style="font-family:var(--font-display);font-size:2rem;color:var(--gold);margin-bottom:0.75rem;">③</div>
+          <h3 style="font-size:1rem;margin-bottom:0.5rem;">Entrez la mesure</h3>
+          <p style="font-size:0.82rem;color:var(--muted);margin:0;">Saisissez le chiffre obtenu ci-dessous. Pour les doigts plus larges aux articulations, mesurez aussi l'articulation et prenez la moyenne.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- SIMULATOR -->
+    <div style="max-width:580px;margin:0 auto;">
+      <div class="sim-panel">
+        <div class="sim-panel-title">Calculateur de taille</div>
+        <div class="sim-panel-sub">Tour de doigt → Taille EU / UK / US</div>
+
+        <div class="input-group">
+          <label class="input-label">Tour de doigt</label>
+          <div class="input-row">
+            <input type="number" class="sim-input" id="finger-input" placeholder="ex: 62" min="40" max="80" step="0.5">
+            <button class="sim-unit active" id="unit-mm" onclick="setUnit('mm')">mm</button>
+            <button class="sim-unit" id="unit-cm" onclick="setUnit('cm')">cm</button>
+          </div>
+          <p style="font-size:0.72rem;color:var(--muted);margin-top:0.5rem;margin-bottom:0;">La mesure en mm est la plus précise. Si vous avez mesuré en cm, passez l'unité en cm.</p>
+        </div>
+
+        <div class="input-group">
+          <label class="input-label">Type de port souhaité</label>
+          <div class="toggle-row">
+            <button class="toggle-btn" onclick="setFit('serré')">Ajusté</button>
+            <button class="toggle-btn active" onclick="setFit('neutre')">Neutre</button>
+            <button class="toggle-btn" onclick="setFit('loose')">Confortable</button>
+          </div>
+          <p style="font-size:0.72rem;color:var(--muted);margin-top:0.5rem;margin-bottom:0;"><strong style="color:var(--white);">Neutre</strong> recommandé pour une première bague. Ajusté si doigt fin et stable.</p>
+        </div>
+
+        <button class="sim-btn" onclick="calculateRing()">Calculer ma taille →</button>
+
+        <div class="result-box" id="ring-result">
+          <div class="result-label">Votre taille de bague</div>
+          <div class="result-sizes" id="ring-sizes"></div>
+          <div class="result-note" id="ring-note"></div>
+        </div>
+      </div>
+
+      <!-- TABLE DE CORRESPONDANCE -->
+      <div style="margin-top:2rem;">
+        <div class="section-label">Table de correspondance complète</div>
+        <div style="border:1px solid var(--border);border-radius:4px;overflow:hidden;">
+          <table style="width:100%;border-collapse:collapse;font-size:0.82rem;">
+            <thead>
+              <tr style="background:var(--dark3);">
+                <th style="padding:0.75rem 1rem;text-align:left;color:var(--gold);font-weight:500;letter-spacing:0.1em;font-size:0.68rem;text-transform:uppercase;">Circ. (mm)</th>
+                <th style="padding:0.75rem 1rem;text-align:center;color:var(--gold);font-weight:500;letter-spacing:0.1em;font-size:0.68rem;text-transform:uppercase;">EU</th>
+                <th style="padding:0.75rem 1rem;text-align:center;color:var(--gold);font-weight:500;letter-spacing:0.1em;font-size:0.68rem;text-transform:uppercase;">UK</th>
+                <th style="padding:0.75rem 1rem;text-align:center;color:var(--gold);font-weight:500;letter-spacing:0.1em;font-size:0.68rem;text-transform:uppercase;">US</th>
+              </tr>
+            </thead>
+            <tbody id="ring-table"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- INFO -->
+    <div style="max-width:720px;margin:4rem auto 0;">
+      <div class="section-label">Conseils d'achat</div>
+      <h2 style="font-size:1.8rem;margin-bottom:2rem;">Bien choisir sa bague homme</h2>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:2rem;">
+        <div>
+          <h3 style="font-size:1rem;margin-bottom:0.6rem;color:var(--gold);">Quel doigt ?</h3>
+          <p style="font-size:0.87rem;color:var(--muted);">L'annulaire gauche reste le choix classique. L'index et le majeur de la main droite sont plébiscités pour les bagues de style. La taille peut varier d'un doigt à l'autre, toujours mesurer le doigt cible.</p>
+        </div>
+        <div>
+          <h3 style="font-size:1rem;margin-bottom:0.6rem;color:var(--gold);">Quand mesurer ?</h3>
+          <p style="font-size:0.87rem;color:var(--muted);">En milieu de journée, à température ambiante normale. Évitez le matin (doigts rétractés) et après l'effort physique ou par fortes chaleurs (doigts gonflés). Si entre deux tailles, prenez la plus grande.</p>
+        </div>
+        <div>
+          <h3 style="font-size:1rem;margin-bottom:0.6rem;color:var(--gold);">Largeur de la bague</h3>
+          <p style="font-size:0.87rem;color:var(--muted);">Une bague large (6mm+) se porte généralement une demi-taille au-dessus de votre taille habituelle. Elle embrasse plus de surface et peut sembler plus serrée à l'usage.</p>
+        </div>
+        <div>
+          <h3 style="font-size:1rem;margin-bottom:0.6rem;color:var(--gold);">Marques recommandées</h3>
+          <p style="font-size:0.87rem;color:var(--muted);">Pour des bagues homme de qualité en argent 925 et acier, la marque <a href="https://atlas-jewelry.com" target="_blank" rel="noopener" style="color:var(--gold);border-bottom:1px solid rgba(196,150,58,0.3);">ATLAS</a> propose des collections narratives avec guide de taille intégré.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="cta-band">
+  <div class="container">
+    <h2>Simulez aussi votre taille de bracelet</h2>
+    <p>Tour de poignet → taille idéale selon le type de port.</p>
+    <a href="simulateur-bracelet.html" class="btn btn-gold">Simulateur bracelet →</a>
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <span>© 2025 Guide Bijoux Homme — Ressource indépendante</span>
+      <div class="footer-links">
+        <a href="simulateur-bague.html">Taille bague</a>
+        <a href="simulateur-bracelet.html">Taille bracelet</a>
+        <a href="guide-metaux.html">Guide métaux</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+let currentUnit = 'mm';
+let currentFit = 'neutre';
+
+const RING_DATA = [
+  {circ:47,eu:47,uk:'H',us:'3.5'},{circ:49,eu:49,uk:'I',us:'4'},
+  {circ:50,eu:50,uk:'J',us:'5'},{circ:51,eu:51,uk:'J½',us:'5.5'},
+  {circ:52,eu:52,uk:'K½',us:'6'},{circ:53,eu:53,uk:'L',us:'6.5'},
+  {circ:54,eu:54,uk:'L½',us:'7'},{circ:55,eu:55,uk:'M½',us:'7.5'},
+  {circ:56,eu:56,uk:'N',us:'8'},{circ:57,eu:57,uk:'N½',us:'8.5'},
+  {circ:58,eu:58,uk:'O',us:'9'},{circ:59,eu:59,uk:'P',us:'9.5'},
+  {circ:60,eu:60,uk:'P½',us:'10'},{circ:61,eu:61,uk:'Q',us:'10.5'},
+  {circ:62,eu:62,uk:'R',us:'11'},{circ:63,eu:63,uk:'R½',us:'11.5'},
+  {circ:64,eu:64,uk:'S',us:'12'},{circ:65,eu:65,uk:'T',us:'12.5'},
+  {circ:67,eu:67,uk:'U',us:'13.5'},{circ:68,eu:68,uk:'V',us:'14'},
+];
+
+const FIT_OFFSET = { serré: -1, neutre: 0, loose: 1 };
+const FIT_NOTES = {
+  serré: 'Port ajusté — la bague doit résister légèrement au passage du nœud. Idéal pour les doigts à articulation fine.',
+  neutre: 'Port neutre — la bague passe l\'articulation sans forcer et ne glisse pas librement. Recommandé pour commencer.',
+  loose: 'Port confortable — la bague glisse facilement et peut légèrement tourner. Préféré pour les grandes bagues (chevalières, large band).'
+};
+
+function setUnit(unit) {
+  currentUnit = unit;
+  document.getElementById('unit-mm').classList.toggle('active', unit === 'mm');
+  document.getElementById('unit-cm').classList.toggle('active', unit === 'cm');
+  document.getElementById('finger-input').placeholder = unit === 'mm' ? 'ex: 62' : 'ex: 6.2';
+}
+
+function setFit(fit) {
+  currentFit = fit;
+  document.querySelectorAll('.toggle-btn').forEach(b => b.classList.remove('active'));
+  event.target.classList.add('active');
+}
+
+function calculateRing() {
+  let val = parseFloat(document.getElementById('finger-input').value);
+  if (!val || isNaN(val)) return;
+  if (currentUnit === 'cm') val = val * 10;
+  val = val + FIT_OFFSET[currentFit];
+
+  const match = RING_DATA.reduce((prev, curr) =>
+    Math.abs(curr.circ - val) < Math.abs(prev.circ - val) ? curr : prev
+  );
+
+  const result = document.getElementById('ring-result');
+  document.getElementById('ring-sizes').innerHTML = `
+    <div class="result-size"><div class="result-size-num">${match.eu}</div><div class="result-size-tag">EU</div></div>
+    <div class="result-size" style="padding-left:1rem;border-left:1px solid var(--border)"><div class="result-size-num">${match.uk}</div><div class="result-size-tag">UK</div></div>
+    <div class="result-size" style="padding-left:1rem;border-left:1px solid var(--border)"><div class="result-size-num">${match.us}</div><div class="result-size-tag">US</div></div>
+  `;
+  document.getElementById('ring-note').textContent = FIT_NOTES[currentFit];
+  result.classList.add('show');
+}
+
+// Build table
+const tbody = document.getElementById('ring-table');
+RING_DATA.forEach((r, i) => {
+  const tr = document.createElement('tr');
+  tr.style.cssText = `background:${i%2===0?'var(--dark)':'var(--dark2)'};`;
+  tr.innerHTML = `
+    <td style="padding:0.6rem 1rem;color:var(--muted)">${r.circ} mm</td>
+    <td style="padding:0.6rem 1rem;text-align:center;font-family:var(--font-display);font-size:1.1rem;">${r.eu}</td>
+    <td style="padding:0.6rem 1rem;text-align:center;font-family:var(--font-display);font-size:1.1rem;">${r.uk}</td>
+    <td style="padding:0.6rem 1rem;text-align:center;font-family:var(--font-display);font-size:1.1rem;">${r.us}</td>
+  `;
+  tbody.appendChild(tr);
+});
+
+document.getElementById('finger-input').addEventListener('keydown', e => {
+  if (e.key === 'Enter') calculateRing();
+});
+</script>
+
+</body>
+</html>
